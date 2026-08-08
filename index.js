@@ -3,6 +3,8 @@ const connectDB = require('./src/db/db')
 connectDB();
 
 
-app.listen(3001 , ()=>{
-    console.log("server is now running")
-});
+const PORT = process.env.PORT || 3001
+
+app.listen(PORT, () => {
+    console.log(`server is now running on ${PORT}`)
+})
