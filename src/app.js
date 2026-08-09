@@ -14,7 +14,8 @@ const cors = require("cors")
 const allowedOrigins = [
     "http://localhost:3000",
     "https://nutra-front-ochre.vercel.app",
-]
+    "https://nutra-front-6tdfgkgn8-rohit-csvs-projects.vercel.app",
+];
 
 
 app.use(
